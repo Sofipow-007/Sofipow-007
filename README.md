@@ -57,7 +57,7 @@ Podés conocer más sobre mí y mis proyectos en mi [Portfolio](https://sofipow-
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Sofipow-007/FitPocket">FitPocket</a> 🤖</h3>
-      <img src="https://img.shields.io/badge/Estado-En%20Desarrollo-a78bfa?style=flat-square&labelColor=0a0a1a"/>
+      <img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
       <br/><br/>
       App Full Stack que genera planes de entrenamiento y dietas personalizados con IA, incluyendo seguimiento diario de rutinas.
       <br/><br/>
