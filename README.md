@@ -3,7 +3,7 @@
   <br/><br/>
 </div>
 
-## <img height="20" src="https://emoji.gg/assets/emoji/7333-parrotdance.gif"> Sobre mí
+## <img height="20" src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif"> Sobre mí
 
 Técnica en Computación egresada de la **ET N° 36** de CABA. Me oriento al desarrollo **BackEnd** y **FrontEnd**, Programación Orientada a Objetos, bases de datos relacionales y no relacionales, y sistemas embebidos. Me apasiona la automatización y la integración de IA en proyectos reales.
 
@@ -150,4 +150,3 @@ Podés conocer más sobre mí y mis proyectos en mi [Portfolio](https://sofipow-
 
   <a href="mailto:power.sofiaet36@gmail.com"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>&nbsp;
 </div>
-<img src="">
