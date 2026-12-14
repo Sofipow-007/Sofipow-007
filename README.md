@@ -13,7 +13,7 @@ Podés conocer más sobre mí y mis proyectos en mi [Portfolio](https://sofipow-
 
 ---
 
-## ⁎ Tecnologías
+## ⁎ Tech Stack
 
 ### Lenguajes
 
