@@ -3,7 +3,7 @@
   <br/><br/>
 </div>
 
-## <img height="20" src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif"> Sobre mí
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="20px"> Sobre mí
 
 Técnica en Computación egresada de la **ET N° 36** de CABA. Me oriento al desarrollo **BackEnd** y **FrontEnd**, Programación Orientada a Objetos, bases de datos relacionales y no relacionales, y sistemas embebidos. Me apasiona la automatización y la integración de IA en proyectos reales.
 
@@ -25,7 +25,7 @@ Podés conocer más sobre mí y mis proyectos en mi [Portfolio](https://sofipow-
 
 ### Backend
 
-<img src="https://img.shields.io/badge/node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white"> <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"> <img src="https://img.shields.io/badge/Sequelize-%2352B0E7.svg?style=for-the-badge&logo=Sequelize&logoColor=white">
+<img src="https://img.shields.io/badge/node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white"> <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"> <img src="https://img.shields.io/badge/Sequelize-%2352B0E7.svg?style=for-the-badge&logo=Sequelize&logoColor=white"> <img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white"> <img src="https://img.shields.io/badge/json%20web%20tokens-%23000000.svg?style=for-the-badge&logo=jsonwebtokens&logoColor=white">
 
 ### Bases de datos
 
@@ -33,42 +33,11 @@ Podés conocer más sobre mí y mis proyectos en mi [Portfolio](https://sofipow-
 
 ### Herramientas
 
-<img src="https://img.shields.io/badge/Visual Studio Code-%232F80ED.svg?style=for-the-badge"> <img src="https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white"> <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/Eclipse-%23FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white"> <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white"> <img src="https://img.shields.io/badge/Arduino%20IDE-%2300979D.svg?style=for-the-badge&logo=Arduino&logoColor=white">
+<img src="https://img.shields.io/badge/Visual Studio Code-%232F80ED.svg?style=for-the-badge"> <img src="https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white"> <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/Eclipse-%23FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white"> <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white"> <img src="https://img.shields.io/badge/Arduino%20IDE-%2300979D.svg?style=for-the-badge&logo=Arduino&logoColor=white"> <img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white"> <img src="https://img.shields.io/badge/render-%23000000.svg?style=for-the-badge&logo=render&logoColor=white">
 
 ### Aprendiendo actualmente
 
 <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"> <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
-
-<!-- <table align="center" border="1">
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <h4>Lenguajes</h4>
-      <img src="https://skillicons.dev/icons?i=js,java,python,cpp"/>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <h4>FrontEnd</h4>
-      <img src="https://skillicons.dev/icons?i=html,css,react"/>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <h4>BackEnd</h4>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,sequelize"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <h4>Bases de Datos</h4>
-      <img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <h4>Herramientas</h4>
-      <img src="https://skillicons.dev/icons?i=vscode,postman,git,eclipse,arduino"/>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <h4>Aprendiendo Actualmente</h4>
-      <img src="https://skillicons.dev/icons?i=docker,postgres"/>
-    </td>
-  </tr>
-</table> -->
 
 ---
 
@@ -113,9 +82,40 @@ Podés conocer más sobre mí y mis proyectos en mi [Portfolio](https://sofipow-
   </tr>
 </table>
 
+<!-- <table align="center" border="1">
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <h4>Lenguajes</h4>
+      <img src="https://skillicons.dev/icons?i=js,java,python,cpp"/>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h4>FrontEnd</h4>
+      <img src="https://skillicons.dev/icons?i=html,css,react"/>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h4>BackEnd</h4>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,sequelize"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <h4>Bases de Datos</h4>
+      <img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h4>Herramientas</h4>
+      <img src="https://skillicons.dev/icons?i=vscode,postman,git,eclipse,arduino"/>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h4>Aprendiendo Actualmente</h4>
+      <img src="https://skillicons.dev/icons?i=docker,postgres"/>
+    </td>
+  </tr>
+</table> -->
+
 ---
 
-## ⟫ Estadísticas
+## <img height="20" src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif"> Estadísticas
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sofipow-007&theme=dark&background=0A0A1A&stroke=A78BFA&alarm=67E8F9&fire=67E8F9&ring=A78BFA&labels=CBD5E1&hide_border=true" height="150" alt="Streak Stats"/>
