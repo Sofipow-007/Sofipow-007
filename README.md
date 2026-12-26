@@ -7,7 +7,7 @@
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="20px"> Sobre mí
 
-Técnica en Computación egresada de la **ET N° 36** de CABA. Me oriento al desarrollo **BackEnd** y **FrontEnd**, Programación Orientada a Objetos, y bases de datos relacionales y no relacionales. Me apasiona la integración de IA en proyectos reales.
+Técnica en Computación egresada de la **ET N° 36** de CABA. Me oriento al desarrollo **BackEnd** y **FrontEnd**, Programación Orientada a Objetos, bases de datos relacionales y no relacionales, y experiencia en sistemas embebidos adquirida durante mi formación técnica. Me apasiona la integración de IA en proyectos reales.
 
 Estoy comenzando mis estudios universitarios en la UBA para seguir formándome, y me encuentro **disponible para pasantías, puestos junior o proyectos freelance**.
 
