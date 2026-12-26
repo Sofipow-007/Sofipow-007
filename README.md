@@ -3,9 +3,11 @@
   <br/><br/>
 </div>
 
+---
+
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="20px"> Sobre mí
 
-Técnica en Computación egresada de la **ET N° 36** de CABA. Me oriento al desarrollo **BackEnd** y **FrontEnd**, Programación Orientada a Objetos, bases de datos relacionales y no relacionales, y sistemas embebidos. Me apasiona la automatización y la integración de IA en proyectos reales.
+Técnica en Computación egresada de la **ET N° 36** de CABA. Me oriento al desarrollo **BackEnd** y **FrontEnd**, Programación Orientada a Objetos, y bases de datos relacionales y no relacionales. Me apasiona la integración de IA en proyectos reales.
 
 Estoy comenzando mis estudios universitarios en la UBA para seguir formándome, y me encuentro **disponible para pasantías, puestos junior o proyectos freelance**.
 
@@ -13,7 +15,7 @@ Podés conocer más sobre mí y mis proyectos en mi [Portfolio](https://sofipow-
 
 ---
 
-## ⁎ Tech Stack
+## <img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" width="20px"> Tech Stack
 
 ### Lenguajes
 
@@ -25,7 +27,7 @@ Podés conocer más sobre mí y mis proyectos en mi [Portfolio](https://sofipow-
 
 ### Backend
 
-<img src="https://img.shields.io/badge/node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white"> <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"> <img src="https://img.shields.io/badge/Sequelize-%2352B0E7.svg?style=for-the-badge&logo=Sequelize&logoColor=white"> <img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white"> <img src="https://img.shields.io/badge/json%20web%20tokens-%23000000.svg?style=for-the-badge&logo=jsonwebtokens&logoColor=white">
+<img src="https://img.shields.io/badge/node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white"> <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"> <img src="https://img.shields.io/badge/Sequelize-%2352B0E7.svg?style=for-the-badge&logo=Sequelize&logoColor=white"> <img src="https://img.shields.io/badge/json%20web%20tokens-%23000000.svg?style=for-the-badge&logo=jsonwebtokens&logoColor=white"> <img src="https://img.shields.io/badge/fastapi-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white">
 
 ### Bases de datos
 
@@ -33,7 +35,11 @@ Podés conocer más sobre mí y mis proyectos en mi [Portfolio](https://sofipow-
 
 ### Herramientas
 
-<img src="https://img.shields.io/badge/Visual Studio Code-%232F80ED.svg?style=for-the-badge"> <img src="https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white"> <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/Eclipse-%23FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white"> <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white"> <img src="https://img.shields.io/badge/Arduino%20IDE-%2300979D.svg?style=for-the-badge&logo=Arduino&logoColor=white"> <img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white"> <img src="https://img.shields.io/badge/render-%23000000.svg?style=for-the-badge&logo=render&logoColor=white">
+<img src="https://img.shields.io/badge/Visual%20Studio%20Code-%232F80ED.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white"> <img src="https://img.shields.io/badge/Postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white"> <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/Eclipse-%23FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white"> <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white"> <img src="https://img.shields.io/badge/Arduino%20IDE-%2300979D.svg?style=for-the-badge&logo=Arduino&logoColor=white"> <img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white"> <img src="https://img.shields.io/badge/render-%23000000.svg?style=for-the-badge&logo=render&logoColor=white">
+
+### Frameworks
+
+<img src="https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white"> <img src="https://img.shields.io/badge/Electron-%23191970.svg?style=for-the-badge&logo=Electron&logoColor=white">
 
 ### Aprendiendo actualmente
 
@@ -41,77 +47,38 @@ Podés conocer más sobre mí y mis proyectos en mi [Portfolio](https://sofipow-
 
 ---
 
-## ⁓ Proyectos Destacados
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Teacup%20Without%20Handle.png" alt="Teacup Without Handle" width="20px" /> Proyectos Destacados
 
-<table align="center" border="0">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sofipow-007/FitPocket">FitPocket</a> 🤖</h3>
-      <img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
-      <br/><br/>
-      App Full Stack que genera planes de entrenamiento y dietas personalizados con IA, incluyendo seguimiento diario de rutinas.
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,js" height="24"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AlejoGuerraa/nextRead">NextRead</a> 📚</h3>
-      <img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
-      <br/><br/>
-      Plataforma Full Stack de lectura con sistemas de calificación, listas personalizadas e interacción social entre usuarios.
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=react,nodejs,mysql,js" height="24"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sofipow-007/PIXIE">PIXIE</a> ⚡</h3>
-      <img src="https://img.shields.io/badge/Estado-En%20Desarrollo-a78bfa?style=flat-square&labelColor=0a0a1a"/>
-      <br/><br/>
-      Sistema embebido (ESP32 + OLED) que centraliza en tiempo real clima, hora y temporizadores para metodologías de estudio.
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=c,cpp,react,arduino,js" height="24"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sofipow-007/NetView">NetView</a> 🌐</h3>
-      <img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
-      <br/><br/>
-      Herramienta en Java para operaciones de red (escaneo de IPs, consulta DNS y métricas NetStat). Incluye ejecutable <code>.jar</code>.
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=java,eclipse" height="24"/>
-    </td>
-  </tr>
-</table>
+### [FitPocket](https://github.com/Sofipow-007/FitPocket):
+  - App Full Stack que genera planes de entrenamiento y dietas personalizados con IA, con seguimiento diario de rutinas.
+  <br/><img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
+  <br/><img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,js" height="22"/>
 
-<!-- <table align="center" border="1">
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <h4>Lenguajes</h4>
-      <img src="https://skillicons.dev/icons?i=js,java,python,cpp"/>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <h4>FrontEnd</h4>
-      <img src="https://skillicons.dev/icons?i=html,css,react"/>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <h4>BackEnd</h4>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,sequelize"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <h4>Bases de Datos</h4>
-      <img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <h4>Herramientas</h4>
-      <img src="https://skillicons.dev/icons?i=vscode,postman,git,eclipse,arduino"/>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <h4>Aprendiendo Actualmente</h4>
-      <img src="https://skillicons.dev/icons?i=docker,postgres"/>
-    </td>
-  </tr>
-</table> -->
+### [Pixie](https://pixie-2-0-tktq.vercel.app/):
+  - Asistente de escritorio para Windows, con el objetivo de asistir con el control del sistema y la productividad de los usuarios. Se puede vincular a una inteligencia artificial para que forme parte de sus decisiones (En desarrollo).
+  <br/><img src="https://img.shields.io/badge/Estado-En%20desarrollo-a78bfa?style=flat-square&labelColor=0a0a1a"/>
+  <br/><img src="https://skillicons.dev/icons?i=react,nodejs,electron,js,windows" height="22"/>
+
+### [FocusMind](https://github.com/Sofipow-007/FocusMind):
+  - Aplicación web para que los estudiantes organicen sus estudios, calificando materias, horarios semanales, exámenes, notas y más (En desarrollo).
+  <br/><img src="https://img.shields.io/badge/Estado-En%20desarrollo-a78bfa?style=flat-square&labelColor=0a0a1a"/>
+  <br/><img src="https://skillicons.dev/icons?i=react,nodejs,js" height="22"/>
+
+### [NextRead](https://github.com/AlejoGuerraa/nextRead):
+  - Plataforma de lectura con calificaciones, listas personalizadas e interacción entre usuarios.
+  <br/><img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
+  <br/><img src="https://skillicons.dev/icons?i=react,nodejs,mysql,js" height="22"/>
+
+### [NetView](https://github.com/Sofipow-007/NetView):
+  - Herramienta de red en Java: escaneo de IPs, consulta DNS y métricas NetStat. Incluye ejecutable `.jar`.
+  <br/><img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
+  <br/><img src="https://skillicons.dev/icons?i=java" height="22"/>
+
+### [Barra](https://github.com/Lautaro-06/Barra):
+  - Sistema de gestión interno de un restaurante o local gastronómico, disponible para el dueño y su personal (cajero, mozo, cocina y administración).
+  <br/><img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
+  <br/><img src="https://skillicons.dev/icons?i=java,python,sqlite,fastapi" height="22"/>
+
 
 ---
 
@@ -127,8 +94,17 @@ Podés conocer más sobre mí y mis proyectos en mi [Portfolio](https://sofipow-
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sofipow-007&layout=compact&theme=dark&bg_color=0A0A0A" alt="Sofia Power Top Languages"/>
 </p>
 
+---
+
 ## <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="40px"> Contacto
 
 <div align="center">
   <a href="https://www.linkedin.com/in/sofia-power-inf/" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp; <a href="mailto:power.sofiaet36@gmail.com"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>&nbsp;
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/footer.svg" alt="Footer" width="100%"/>
+  <br/><br/>
 </div>
