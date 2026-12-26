@@ -51,33 +51,33 @@ Podés conocer más sobre mí y mis proyectos en mi [Portfolio](https://sofipow-
 
 ### [FitPocket](https://github.com/Sofipow-007/FitPocket):
   - App Full Stack que genera planes de entrenamiento y dietas personalizados con IA, con seguimiento diario de rutinas.
-  <br/><img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
-  <br/><img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,js" height="22"/>
+  <br/><img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,js" height="23"/>
+  <br/><br/><img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
 
 ### [Pixie](https://pixie-2-0-tktq.vercel.app/):
-  - Asistente de escritorio para Windows, con el objetivo de asistir con el control del sistema y la productividad de los usuarios. Se puede vincular a una inteligencia artificial para que forme parte de sus decisiones (En desarrollo).
-  <br/><img src="https://img.shields.io/badge/Estado-En%20desarrollo-a78bfa?style=flat-square&labelColor=0a0a1a"/>
-  <br/><img src="https://skillicons.dev/icons?i=react,nodejs,electron,js,windows" height="22"/>
+  - Asistente de escritorio para Windows, con el objetivo de asistir con el control del sistema y la productividad de los usuarios. Se puede vincular a una inteligencia artificial para que forme parte de sus decisiones.
+  <br/><img src="https://skillicons.dev/icons?i=react,nodejs,electron,js,windows" height="23"/>
+  <br/><br/><img src="https://img.shields.io/badge/Estado-En%20desarrollo-a78bfa?style=flat-square&labelColor=0a0a1a"/>
 
 ### [FocusMind](https://github.com/Sofipow-007/FocusMind):
-  - Aplicación web para que los estudiantes organicen sus estudios, calificando materias, horarios semanales, exámenes, notas y más (En desarrollo).
-  <br/><img src="https://img.shields.io/badge/Estado-En%20desarrollo-a78bfa?style=flat-square&labelColor=0a0a1a"/>
-  <br/><img src="https://skillicons.dev/icons?i=react,nodejs,js" height="22"/>
+  - Aplicación web para que los estudiantes organicen sus estudios, calificando materias, horarios semanales, exámenes, notas y más.
+  <br/><img src="https://skillicons.dev/icons?i=react,nodejs,js" height="23"/>
+  <br/><br/><img src="https://img.shields.io/badge/Estado-En%20desarrollo-a78bfa?style=flat-square&labelColor=0a0a1a"/>
 
 ### [NextRead](https://github.com/AlejoGuerraa/nextRead):
   - Plataforma de lectura con calificaciones, listas personalizadas e interacción entre usuarios.
-  <br/><img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
-  <br/><img src="https://skillicons.dev/icons?i=react,nodejs,mysql,js" height="22"/>
+  <br/><img src="https://skillicons.dev/icons?i=react,nodejs,mysql,js" height="23"/>
+  <br/><br/><img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
 
 ### [NetView](https://github.com/Sofipow-007/NetView):
   - Herramienta de red en Java: escaneo de IPs, consulta DNS y métricas NetStat. Incluye ejecutable `.jar`.
-  <br/><img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
-  <br/><img src="https://skillicons.dev/icons?i=java" height="22"/>
+  <br/><img src="https://skillicons.dev/icons?i=java" height="23"/>
+  <br/><br/><img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
 
 ### [Barra](https://github.com/Lautaro-06/Barra):
   - Sistema de gestión interno de un restaurante o local gastronómico, disponible para el dueño y su personal (cajero, mozo, cocina y administración).
-  <br/><img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
-  <br/><img src="https://skillicons.dev/icons?i=java,python,sqlite,fastapi" height="22"/>
+  <br/><img src="https://skillicons.dev/icons?i=java,python,fastapi" height="23"/>
+  <br/><br/><img src="https://img.shields.io/badge/Estado-Finalizado-67e8f9?style=flat-square&labelColor=0a0a1a"/>
 
 
 ---
